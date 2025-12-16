@@ -1,0 +1,91 @@
+# Eureka练习模块配置
+
+# 练习主题
+name: "Eureka练习"
+description: "Netflix开源的服务发现框架练习"
+difficulty: "beginner"
+
+# 练习模块列表
+modules:
+  - id: "01-introduction"
+    name: "Eureka简介练习"
+    description: "了解Eureka的基本概念和核心价值的练习"
+    chapters:
+      - id: "01-what-is-eureka-practice"
+        name: "什么是Eureka？练习"
+
+  - id: "02-setup-and-register"
+    name: "Eureka安装与注册练习"
+    description: "搭建Eureka Server和注册服务实例的练习"
+    chapters:
+      - id: "01-standalone-server-practice"
+        name: "单机版Eureka Server练习"
+      - id: "02-service-registration-practice"
+        name: "服务注册与发现练习"
+
+# 练习配置
+practice:
+  # 练习类型配置
+  types:
+    - id: "multiple-choice"
+      name: "选择题"
+      description: "从多个选项中选择正确答案"
+    - id: "fill-in-blank"
+      name: "填空题"
+      description: "填写正确的答案内容"
+    - id: "short-answer"
+      name: "简答题"
+      description: "简要回答问题"
+    - id: "hands-on"
+      name: "实践题"
+      description: "动手实现功能或编写代码"
+
+  # 练习难度配置
+  difficulties:
+    - id: "easy"
+      name: "简单"
+      description: "基础概念和知识点"
+    - id: "medium"
+      name: "中等"
+      description: "综合应用和理解"
+    - id: "hard"
+      name: "困难"
+      description: "深入理解和复杂应用"
+
+# 环境配置
+environment:
+  # 必要的依赖
+  dependencies:
+    - name: "Java"
+      version: "11+"
+      required: true
+    - name: "Maven"
+      version: "3.6+"
+      required: true
+    - name: "Spring Boot"
+      version: "2.5+"
+      required: true
+    - name: "Spring Cloud"
+      version: "2020.0+"
+      required: true
+
+  # 推荐工具
+  recommended_tools:
+    - name: "IntelliJ IDEA"
+      version: "2021+"
+      description: "Java开发IDE"
+    - name: "Visual Studio Code"
+      version: "1.60+"
+      description: "轻量级代码编辑器"
+    - name: "Postman"
+      version: "9.0+"
+      description: "API测试工具"
+
+# 学习路径
+learning_path:
+  - module: "01-introduction"
+    chapters: ["01-what-is-eureka-practice"]
+    description: "先了解Eureka的基本概念"
+  - module: "02-setup-and-register"
+    chapters: ["01-standalone-server-practice", "02-service-registration-practice"]
+    description: "然后学习搭建和使用Eureka"

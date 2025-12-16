@@ -1,0 +1,367 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* 应用布局样式 */
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.app header {
+  background-color: #2196f3;
+  color: white;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.app header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.app main {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 1.5rem;
+  flex: 1;
+}
+
+.content-area {
+  background-color: #fafafa;
+  border-radius: 8px;
+  padding: 1.5rem;
+  text-align: left;
+}
+
+.content-area h2 {
+  margin-top: 0;
+  color: #333;
+}
+
+/* 响应式布局 */
+@media (max-width: 768px) {
+  .app main {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 学习路径导航组件样式 */
+.learning-path-nav {
+  background-color: #fafafa;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.learning-path-nav h2 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  color: #333;
+  font-size: 1.25rem;
+}
+
+.path-node {
+  margin-bottom: 1rem;
+  padding: 0.75rem;
+  border-radius: 6px;
+  background-color: white;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.path-node:hover {
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+  transform: translateY(-1px);
+}
+
+.path-node.completed {
+  border-left: 4px solid #4caf50;
+}
+
+.path-node.current {
+  border-left: 4px solid #2196f3;
+  background-color: #e3f2fd;
+}
+
+.path-node-title {
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+  color: #333;
+}
+
+.path-node-description {
+  font-size: 0.875rem;
+  color: #666;
+  margin-bottom: 0.5rem;
+}
+
+.path-node-children {
+  margin-left: 1.5rem;
+  margin-top: 0.5rem;
+}
+
+/* 交互式教程组件样式 */
+.interactive-tutorial {
+  margin-bottom: 2rem;
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.interactive-tutorial h2 {
+  margin-bottom: 1.5rem;
+  font-size: 1.25rem;
+}
+
+.tutorial-step {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #eee;
+}
+
+.tutorial-step:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.tutorial-step-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.tutorial-step-title {
+  font-weight: 600;
+  color: #333;
+}
+
+.tutorial-step-status {
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.tutorial-step-status.completed {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+
+.tutorial-step-status.incomplete {
+  background-color: #fff3e0;
+  color: #e65100;
+}
+
+.tutorial-step-content {
+  margin-bottom: 1rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+.tutorial-step-code {
+  background-color: #f5f5f5;
+  padding: 1rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.875rem;
+  overflow-x: auto;
+}
+
+.tutorial-step-task {
+  background-color: #e3f2fd;
+  padding: 1rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  border-left: 4px solid #2196f3;
+}
+
+.tutorial-step-task p {
+  margin: 0;
+  color: #1565c0;
+}
+
+.complete-step-btn {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.complete-step-btn:hover {
+  background-color: #43a047;
+}
+
+.complete-step-btn:disabled {
+  background-color: #a5d6a7;
+  cursor: not-allowed;
+}
+
+/* 实践环境组件样式 */
+.practice-environment {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.practice-environment h2 {
+  margin-bottom: 1.5rem;
+  font-size: 1.25rem;
+}
+
+.environment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.environment-name {
+  font-weight: 600;
+  color: #333;
+}
+
+.environment-status {
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.environment-status.idle {
+  background-color: #e0e0e0;
+  color: #616161;
+}
+
+.environment-status.starting {
+  background-color: #fff3e0;
+  color: #e65100;
+}
+
+.environment-status.running {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+
+.environment-status.stopped {
+  background-color: #ffebee;
+  color: #c62828;
+}
+
+.environment-status.error {
+  background-color: #ffebee;
+  color: #c62828;
+}
+
+.environment-controls {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.control-btn {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.control-btn.start {
+  background-color: #4caf50;
+  color: white;
+}
+
+.control-btn.start:hover:not(:disabled) {
+  background-color: #43a047;
+}
+
+.control-btn.stop {
+  background-color: #f44336;
+  color: white;
+}
+
+.control-btn.stop:hover:not(:disabled) {
+  background-color: #e53935;
+}
+
+.control-btn.restart {
+  background-color: #ff9800;
+  color: white;
+}
+
+.control-btn.restart:hover:not(:disabled) {
+  background-color: #f57c00;
+}
+
+.control-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.terminal {
+  background-color: #2d2d2d;
+  border-radius: 8px;
+  padding: 1rem;
+  color: #e0e0e0;
+  font-family: 'Courier New', Courier, monospace;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+}
+
+.terminal-output {
+  flex: 1;
+  overflow-y: auto;
+  margin-bottom: 1rem;
+}
+
+.terminal-line {
+  margin-bottom: 0.5rem;
+  line-height: 1.4;
+}
+
+.terminal-line:nth-child(odd):not(:contains('$')) {
+  color: #a8a8a8;
+}
+
+.terminal-input-form {
+  display: flex;
+  align-items: center;
+}
+
+.prompt {
+  color: #4caf50;
+  margin-right: 0.5rem;
+  font-weight: 500;
+}
+
+.terminal-input {
+  flex: 1;
+  background-color: transparent;
+  border: none;
+  color: #e0e0e0;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.9375rem;
+  outline: none;
+}
+
+.terminal-input::placeholder {
+  color: #666;
+}

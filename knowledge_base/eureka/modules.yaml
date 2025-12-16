@@ -1,0 +1,26 @@
+# Eureka学习模块配置
+
+# 学习主题
+name: "Eureka"
+description: "Netflix开源的服务发现框架"
+difficulty: "beginner"
+
+# 模块列表
+modules:
+  - id: "01-introduction"
+    name: "Eureka简介"
+    description: "了解Eureka的基本概念和核心价值"
+    chapters:
+      - id: "01-what-is-eureka"
+        name: "什么是Eureka？"
+      - id: "02-core-concepts"
+        name: "Eureka核心概念"
+
+  - id: "02-setup-and-register"
+    name: "Eureka安装与注册"
+    description: "搭建Eureka Server和注册服务实例"
+    chapters:
+      - id: "01-standalone-server"
+        name: "单机版Eureka Server"
+      - id: "02-service-registration"
+        name: "服务注册与发现"
